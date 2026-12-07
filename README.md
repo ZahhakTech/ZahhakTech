@@ -1,70 +1,46 @@
 <!-- GitHub profile repository: public presentation, not an application runtime. -->
 
-Bu profil Zahhak Studio'nun herkese açık tanıtım alanıdır. Açık kaynaklar için [GitHub depolarına](https://github.com/ZahhakTech?tab=repositories) bakın; her deponun README ve lisansı kapsamını açıklar.
+<p align="center"><a href="https://zahhak.tech"><img src="assets/zahhak-studio-banner.png" alt="Zahhak Studio: full-stack studio, Antalya, since 2021" width="100%"></a></p>
 
-This profile introduces Zahhak Studio. Browse our [public repositories](https://github.com/ZahhakTech?tab=repositories) and read each project's README and license for its scope.
+<p align="center">
+<a href="https://zahhak.tech"><b>zahhak.tech</b></a> ·
+<a href="https://zahhak.tech/tr/">Türkçe</a> ·
+<a href="https://zahhak.tech/products/">Products</a> ·
+<a href="https://zahhak.tech/quote/">Get a scoped quote</a>
+</p>
 
-<div align="center">
+## 🇬🇧 English
 
-<img src="assets/zahhak-studio.svg" alt="Zahhak Studio" width="260">
+Zahhak Studio is a full-stack software studio founded in 2021 by Mustafa Berke Aydoğan in Antalya. We design, build and run websites, web and mobile apps, online stores, the integrations between them and the automations on top, and we stay after launch. We connect what you already use and build what is missing from scratch.
 
-**Otomasyonla başladık, işinizi internete taşıyoruz.**
+| Family | What it covers |
+|---|---|
+| **Software, Web & Mobile** | Corporate sites, landing pages, portals, custom web apps and SaaS, iOS and Android apps (React Native) |
+| **Commerce** | Stores on Shopify, WooCommerce or built from scratch; marketplaces, payments, shipping and invoicing as one operation |
+| **Automation & AI** | Workflow automation, AI customer support and assistants, with a person approving anything that leaves the company |
+| **Growth** | Conversion tracking, technical SEO and paid media, measured on numbers you can trust |
 
-*We started with automation. Now we take your business online.*
+**How we work:** a written scope and a fixed setup price before work starts, a monthly plan for hosting, maintenance and support, and accounts, domains and data that stay in your name.
 
-🌐 [zahhak.tech](https://zahhak.tech)
+**Stack:** TypeScript · Next.js · React Native · Node.js · PostgreSQL · Supabase · Vercel · Cloudflare · Docker
 
-</div>
+## 🇹🇷 Türkçe
 
----
+Zahhak Studio, 2021'de Mustafa Berke Aydoğan'ın Antalya'da kurduğu full-stack bir yazılım stüdyosu. Web sitelerini, web ve mobil uygulamaları, online mağazaları, aralarındaki entegrasyonları ve üzerlerindeki otomasyonları tasarlar, geliştirir ve işletiriz; yayından sonra da yanınızdayız. Kullandığınızı bağlar, eksik olanı sıfırdan geliştiririz.
 
-## 🇹🇷
+| Aile | Neleri kapsar |
+|---|---|
+| **Yazılım, web ve mobil** | Kurumsal siteler, kampanya sayfaları, portallar, özel web uygulamaları ve SaaS, iOS ve Android uygulamaları (React Native) |
+| **E-ticaret** | Shopify, ikas ya da sıfırdan mağazalar; pazaryeri, ödeme, kargo ve fatura tek operasyon olarak |
+| **Otomasyon ve AI** | İş akışı otomasyonu, AI müşteri desteği ve asistanlar; şirket dışına çıkan her şeyi bir kişi onaylar |
+| **Büyüme** | Dönüşüm takibi, teknik SEO ve reklam yönetimi; güvenebileceğiniz rakamlarla |
 
-Zahhak Studio yolculuğuna iş otomasyonlarıyla başladı. Tekrar eden işleri devralan akıllı iş akışları ve yapay zekâ destekli süreçler kurduk. Bu altyapı güçlendikçe aynı temeli e-ticaret ve kurumsal web çözümlerine taşıdık. Bugün markaları internete taşıyor, satışa hazır hâle getiriyor ve büyürken yanlarında kalıyoruz.
-
-**Çözümlerimiz**
-
-- ⚙️ **Otomasyon:** Tekrar eden işleri devralan akıllı iş akışları ve yapay zekâ destekli müşteri deneyimi
-- 🛒 **E-Ticaret:** Satışa hazır, yönetimi kolay online mağazalar; kargo, ödeme ve pazaryeri bağlantıları dahil
-- 🏢 **Kurumsal Web:** Markanızı en iyi anlatan, hızlı ve güvenli web siteleri
-
-**Açık kaynak**
-
-Ürünlerimizi stüdyo olarak geliştiriyoruz. Bazı parçaları ise toplulukla paylaşmayı seviyoruz: otomasyon araçları, ajan orkestrasyonu gibi. Katkıya açığız; bir arayüz giydirmesi, bir eklenti, bir fikir. Depoları takipte kalın.
-
----
-
-## 🇬🇧
-
-Zahhak Studio began its journey with business automation. We built smart workflows that take over repetitive work and processes powered by AI. As that foundation grew stronger, we brought the same core to e-commerce and corporate web solutions. Today we take brands online, make them ready to sell, and stay with them as they grow.
-
-**What we offer**
-
-- ⚙️ **Automation:** Smart workflows that take over repetitive work, plus AI assisted customer experience
-- 🛒 **E-Commerce:** Ready to sell, easy to manage online stores with shipping, payment, and marketplace integrations
-- 🏢 **Corporate Web:** Fast, secure websites that tell your brand's story
-
-**Open source**
-
-We build our products as a studio. Some pieces we love sharing with the community, like automation tools and agent orchestration. Contributions welcome: a UI theme, a plugin, an idea. Watch this space.
+**Nasıl çalışırız:** İş başlamadan yazılı kapsam ve sabit kurulum fiyatı; barındırma, bakım ve destek için aylık plan; hesaplar, alan adları ve veriler sizin adınıza.
 
 ---
 
-<div align="center">
+<p align="center">
+✉️ <a href="mailto:info@zahhak.tech">info@zahhak.tech</a> · 🌐 <a href="https://zahhak.tech">zahhak.tech</a> · 📸 <a href="https://instagram.com/zahhak.tech">@zahhak.tech</a>
+</p>
 
-**Markalarımız · Our brands**
-
-<img src="assets/zahhak-studio.svg" alt="Zahhak Studio" width="200">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/zahhak-labs.svg" alt="Zahhak Labs" width="200">
-
-<sub>**Zahhak Studio** üretim atölyemiz: e-ticaret, kurumsal web ve otomasyon çözümleri. **Zahhak Labs** blogumuz: yazılarımız ve paylaşımlarımız [blog.zahhak.tech](https://blog.zahhak.tech) adresinde.<br>
-<i>Zahhak Studio is our production house for commerce, web, and automation. Zahhak Labs is our blog: articles and updates live at <a href="https://blog.zahhak.tech">blog.zahhak.tech</a>.</i></sub>
-
-</div>
-
----
-
-<div align="center">
-
-✉️ info@zahhak.tech · 🌐 [zahhak.tech](https://zahhak.tech) · ✈️ [Telegram](https://t.me/zahhak_tech) · 📸 [Instagram](https://instagram.com/zahhak.tech)
-
-</div>
+<sub>Most of our work is client and product code kept in private repositories. Public repositories each explain their scope and license in their own README. · Çalışmalarımızın çoğu özel depolarda duran müşteri ve ürün kodudur; açık depoların kapsamı ve lisansı kendi README dosyalarında yazar.</sub>
