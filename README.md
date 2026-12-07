@@ -40,7 +40,7 @@ Zahhak Studio, 2021'de Mustafa Berke Aydoğan'ın Antalya'da kurduğu full-stack
 ---
 
 <p align="center">
-✉️ <a href="mailto:info@zahhak.tech">info@zahhak.tech</a> · 🌐 <a href="https://zahhak.tech">zahhak.tech</a> · 📸 <a href="https://instagram.com/zahhak.tech">@zahhak.tech</a>
+✉️ <a href="mailto:info@zahhak.tech">info@zahhak.tech</a> · 🌐 <a href="https://zahhak.tech">zahhak.tech</a> · 📸 <a href="https://instagram.com/zahhak.tech">@zahhak.tech</a> · ✈️ <a href="https://t.me/zahhak_tech">Telegram</a>
 </p>
 
 <sub>Most of our work is client and product code kept in private repositories. Public repositories each explain their scope and license in their own README. · Çalışmalarımızın çoğu özel depolarda duran müşteri ve ürün kodudur; açık depoların kapsamı ve lisansı kendi README dosyalarında yazar.</sub>
