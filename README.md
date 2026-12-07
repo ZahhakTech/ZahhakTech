@@ -1,6 +1,6 @@
 <!-- GitHub profile repository: public presentation, not an application runtime. -->
 
-<p align="center"><a href="https://zahhak.tech"><img src="assets/zahhak-studio-banner.png" alt="Zahhak Studio: full-stack studio, Antalya, since 2021" width="100%"></a></p>
+<p align="center"><a href="https://zahhak.tech"><img src="assets/zahhak-studio-banner.png" alt="Zahhak Studio: full-stack studio, founded in Antalya in 2021, based in Düsseldorf" width="100%"></a></p>
 
 <p align="center">
 <a href="https://zahhak.tech"><b>zahhak.tech</b></a> ·
@@ -11,7 +11,7 @@
 
 ## 🇬🇧 English
 
-Zahhak Studio is a full-stack software studio founded in 2021 by Mustafa Berke Aydoğan in Antalya. We design, build and run websites, web and mobile apps, online stores, the integrations between them and the automations on top, and we stay after launch. We connect what you already use and build what is missing from scratch.
+Zahhak Studio is a full-stack software studio founded in 2021 by Mustafa Berke Aydoğan in Antalya and now based in Düsseldorf, working for businesses in Germany, Türkiye and beyond. We design, build and run websites, web and mobile apps, online stores, the integrations between them and the automations on top, and we stay after launch. We connect what you already use and build what is missing from scratch.
 
 | Family | What it covers |
 |---|---|
@@ -26,7 +26,7 @@ Zahhak Studio is a full-stack software studio founded in 2021 by Mustafa Berke A
 
 ## 🇹🇷 Türkçe
 
-Zahhak Studio, 2021'de Mustafa Berke Aydoğan'ın Antalya'da kurduğu full-stack bir yazılım stüdyosu. Web sitelerini, web ve mobil uygulamaları, online mağazaları, aralarındaki entegrasyonları ve üzerlerindeki otomasyonları tasarlar, geliştirir ve işletiriz; yayından sonra da yanınızdayız. Kullandığınızı bağlar, eksik olanı sıfırdan geliştiririz.
+Zahhak Studio, 2021'de Mustafa Berke Aydoğan'ın Antalya'da kurduğu, bugün Düsseldorf merkezli full-stack bir yazılım stüdyosu; Almanya, Türkiye ve ötesindeki işletmeler için çalışıyoruz. Web sitelerini, web ve mobil uygulamaları, online mağazaları, aralarındaki entegrasyonları ve üzerlerindeki otomasyonları tasarlar, geliştirir ve işletiriz; yayından sonra da yanınızdayız. Kullandığınızı bağlar, eksik olanı sıfırdan geliştiririz.
 
 | Aile | Neleri kapsar |
 |---|---|
